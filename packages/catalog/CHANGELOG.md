@@ -4,6 +4,7 @@
 
 ### Added
 
+- Custom Responses models can explicitly advertise Codex-style Persistent thinking independently of their standard effort levels ([#25103](https://github.com/can1357/oh-my-pi/pull/25103) by [@wlndysky](https://github.com/wlndysky)).
 - Added Grok 5 reasoning-effort support with `minimal` through `max` levels, mapping `minimal` to `low` and `xhigh` to `high` across xAI, Stencil Cloud, and compatible gateways
 
 ### Fixed

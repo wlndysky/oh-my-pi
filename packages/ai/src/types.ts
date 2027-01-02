@@ -1823,6 +1823,8 @@ export interface DeveloperMessage {
 	 * `additional_tools` input item (see {@link ResponsesToolControls}); never stored.
 	 */
 	additionalTools?: Tool[];
+	/** Persistent mode control, including replay and deactivation. Never a user continuation. */
+	persistentControl?: true;
 	timestamp: number; // Unix timestamp in milliseconds
 }
 
