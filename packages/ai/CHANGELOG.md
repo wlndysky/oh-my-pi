@@ -4,6 +4,8 @@
 
 ### Added
 
+- SDK callers can use `takesAudioInput(api)` to check whether an API can carry inline audio independently of a model's declared inputs ([#25020](https://github.com/can1357/oh-my-pi/pull/25020) by [@wlndysky](https://github.com/wlndysky))
+
 - `omp usage` and `/usage` now report 5-hour and weekly quota for Zhipu Coding Plan (`zhipu-coding-plan`) accounts, and credential selection takes that quota into account ([#24694](https://github.com/can1357/oh-my-pi/pull/24694) by [@parkavenue9639](https://github.com/parkavenue9639)).
 
 ### Fixed
